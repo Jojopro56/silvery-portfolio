@@ -1,0 +1,1 @@
+$nr = 1; Get-ChildItem -File | ForEach-Object { Rename-Item $_.FullName -NewName ("$nr" + $_.Extension); $nr++ }
